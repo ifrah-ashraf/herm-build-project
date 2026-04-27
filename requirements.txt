@@ -1,0 +1,2 @@
+# v0 intentionally uses only Python standard library.
+# Add dependencies here later only when they are truly needed.
